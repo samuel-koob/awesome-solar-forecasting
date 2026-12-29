@@ -105,6 +105,15 @@ This section contains useful datasets and resources for solar and photovoltaic e
     https://frugalcast.cyrilvoyant.com/
     </details>
 
+- **GribStream solar irradiance forecasts for Germany**
+    <details>
+    <summary>Details</summary>
+
+    This dataset pairs seven forecasts of six-hour mean global horizontal irradiance with observations from 10 German weather stations in November 2026. Each interval includes three forecast runs, so you can check whether a later run reduced the error at a given station.
+
+    [CSV and example notebook](https://huggingface.co/datasets/GribStream/germany-solar-forecasts) · [Methods and results](https://gribstream.com/blog/ai-vs-traditional-weather-models-solar-forecast-germany)
+    </details>
+
 ## Neural Networks for Cloud Prediction and Photovoltaic Energy Forecasting
 This section contains resources on the use of Convolutional Neural Networks (CNNs) for solar and photovoltaic energy forecasting.
 
